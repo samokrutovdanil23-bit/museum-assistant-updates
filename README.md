@@ -2,7 +2,8 @@
 
 Здесь находятся установщики для музейного компьютера. Текущий выпуск — **0.8.16**.
 
-- [Скачать актуальный ZIP с одним EXE](https://github.com/samokrutovdanil23-bit/museum-assistant-updates/releases/latest/download/Museum-Update-0.8.16.zip)
+- [Скачать ZIP 0.8.16 с одним EXE](https://github.com/samokrutovdanil23-bit/museum-assistant-updates/releases/download/v0.8.16/Museum-Update-0.8.16.zip)
+- [Актуальный выпуск](https://github.com/samokrutovdanil23-bit/museum-assistant-updates/releases/latest)
 - [Все опубликованные установщики и примечания](https://github.com/samokrutovdanil23-bit/museum-assistant-updates/releases)
 - [Что добавлялось и исправлялось по версиям](HISTORY.md)
 - [Управление разработкой и исходники — закрытый репозиторий владельца](https://github.com/samokrutovdanil23-bit/museum-assistant)
